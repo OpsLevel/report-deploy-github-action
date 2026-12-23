@@ -8,6 +8,9 @@ on:
       - '.github/workflows/test.yml'
       - '**/*'
 
+permissions:
+  contents: read
+
 jobs:
   test-report-deploy-with-cli:
     runs-on: ubuntu-latest
